@@ -1,0 +1,10 @@
+# Ignorar ambiente virtual
+.envproj19/
+.venv/
+venv/
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
